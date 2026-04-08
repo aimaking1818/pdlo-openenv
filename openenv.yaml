@@ -1,0 +1,8 @@
+name: pdlo-env
+version: 1.0
+
+entrypoint: app.env:PDLOEnv
+
+observation_model: app.models.Observation
+action_model: app.models.Action
+reward_model: app.models.Reward
